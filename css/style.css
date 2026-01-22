@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Page Layout */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    animation: slideDown 1s ease;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    font-family: 'Algerian', 'Times New Roman', serif;
+}
+
+header p {
+    font-size: 14px;
+    opacity: 0.9;
+    font-family:castellar ;
+}
+
+/* Navbar */
+nav {
+    background: #102a43;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: transparent;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.8);
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+
+/* Center Content */
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    animation: fadeIn 1.2s ease;
+}
+
+/* Section Heading (Search Trains / Seats / Passenger / Payment) */
+.section-title {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #102a43;
+    font-family: 'Algerian', 'Times New Roman', serif;
+    text-align: center;
+}
+
+/* Cards – 3 centered cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.4s;
+    text-align: center;
+    animation: popUp 0.8s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+    color: #102a43;
+    margin-bottom: 10px;
+    font-family: 'Algerian', 'Times New Roman', serif;
+}
+
+/* Box model (Passenger Details / Payment) */
+.home-box {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    animation: popUp 1s ease;
+}
+
+/* Forms */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #ff9800, #ff5722);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ff5722, #ff9800);
+    transform: scale(1.05);
+}
+
+/* Confirmation */
+.success {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: popUp 1s ease;
+}
+
+/* Footer */
+.footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-family: 'Algerian', 'Times New Roman', serif;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Page Layout */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    animation: slideDown 1s ease;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    font-family: 'Algerian', 'Times New Roman', serif;
+}
+
+header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Navbar */
+nav {
+    background: #102a43;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    color: #ffd700;
+    font-weight: 700;
+    font-size: 18px;
+    margin-right: 20px;
+}
+
+.nav-logo span {
+    font-size: 24px;
+    margin-right: 6px;
+}
+
+nav a {
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+/* Navbar Hover Shadow Effect */
+nav a:hover {
+    background: transparent;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.8);
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+
+/* Center Content */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    animation: fadeIn 1.2s ease;
+}
+
+/* Home Page Box Model (Like Confirmation Page) */
+.home-box {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+    animation: popUp 1s ease;
+}
+
+/* Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.4s;
+    animation: popUp 0.8s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+    color: #102a43;
+    margin-bottom: 10px;
+    font-family: 'Algerian', 'Times New Roman', serif;
+}
+
+/* Forms */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+form input, form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #ff9800, #ff5722);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ff5722, #ff9800);
+    transform: scale(1.05);
+}
+
+/* Confirmation */
+.success {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: popUp 1s ease;
+}
+
+/* Footer */
+.footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-family: 'Algerian', 'Times New Roman', serif;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

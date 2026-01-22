@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Trains</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Railway Reservation</h1>
+    <p>TN Railways</p>
+</header>
+<nav>
+    <div class="nav-logo">
+        <span>🚆</span> TN Railways
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="search.html">Search Trains</a>
+    <a href="seats.html">Seat Availability</a>
+    <a href="passenger.html">Passenger Details</a>
+    <a href="payment.html">Payment</a>
+    <a href="confirmation.html">Confirmation</a>
+</nav>
+
+
+<div class="container">
+    <h2>Available Trains</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Pandian Express</h3>
+            <p>Chennai → Madurai</p>
+            <button onclick="bookTrain('Pandian Express')">Book</button>
+        </div>
+
+        <div class="card">
+            <h3>Vaigai Express</h3>
+            <p>Chennai → Madurai</p>
+            <button onclick="bookTrain('Vaigai Express')">Book</button>
+        </div>
+
+        <div class="card">
+            <h3>Nilgiri Express</h3>
+            <p>Chennai → Coimbatore</p>
+            <button onclick="bookTrain('Nilgiri Express')">Book</button>
+        </div>
+    </div>
+</div>
+
+<div class="footer">© 2026 TN Railways</div>
+
+<script src="/js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Seat Availability</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Railway Reservation</h1>
+    <p>TN Railways</p>
+</header>
+<nav>
+    <div class="nav-logo">
+        <span>🚆</span> TN Railways
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="search.html">Search Trains</a>
+    <a href="seats.html">Seat Availability</a>
+    <a href="passenger.html">Passenger Details</a>
+    <a href="payment.html">Payment</a>
+    <a href="confirmation.html">Confirmation</a>
+</nav>
+
+
+<div class="container">
+    <h2>Select Seat</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>SL - Sleeper</h3>
+            <p>Available: 30</p>
+            <button onclick="selectSeat('Sleeper')">Select</button>
+        </div>
+
+        <div class="card">
+            <h3>3A - AC</h3>
+            <p>Available: 18</p>
+            <button onclick="selectSeat('3AC')">Select</button>
+        </div>
+
+        <div class="card">
+            <h3>2A - AC</h3>
+            <p>Available: 8</p>
+            <button onclick="selectSeat('2AC')">Select</button>
+        </div>
+    </div>
+</div>
+
+<div class="footer">© 2026 TN Railways</div>
+
+<script src="/js/app.js"></script>
+
+</body>
+</html>
